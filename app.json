@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "SvinGott",
+    "slug": "svingott",
+    "description": "Planera middagen med det du redan har hemma.",
+    "version": "1.0.0",
+    "scheme": "svingott",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "se.svingott.app"
+    },
+    "android": {
+      "package": "se.svingott.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
